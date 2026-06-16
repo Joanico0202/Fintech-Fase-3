@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fintech-AI - Login</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-circuit min-h-screen flex items-center justify-center p-4">
+
+    <main class="w-full max-w-md bg-cyan-950/40 backdrop-blur-md border border-cyan-500/30 rounded-3xl p-8 shadow-2xl text-white flex flex-col items-center">
+        
+        <h1 class="text-xl font-mono tracking-wide mb-6">Bem vindo a Fintech-AI!</h1>
+
+        <div class="w-28 h-28 mb-6 flex items-center justify-center bg-cyan-900/50 rounded-full border border-cyan-400/40 shadow-inner relative">
+            
+            <span class="text-5xl">🤖</span>
+            <div class="absolute -top-1 -right-1 w-4 h-4 bg-cyan-400 rounded-full animate-ping"></div>
+        </div>
+
+        <form class="w-full flex flex-col gap-4">
+            
+            
+            <div class="flex flex-col gap-1">
+                <label for="email" class="text-sm font-light tracking-wider pl-1">E-mail:</label>
+                <input 
+                    type="email" 
+                    id="email" 
+                    placeholder="joao.silva@exemplo.com" 
+                    required
+                    class="w-full bg-teal-500/80 text-cyan-950 placeholder-cyan-900/70 font-medium px-4 py-2.5 rounded-xl focus:outline-none focus:ring-2 focus:ring-cyan-300 transition-all"
+                >
+            </div>
+
+            <div class="flex flex-col gap-1">
+                <label for="password" class="text-sm font-light tracking-wider pl-1">Password:</label>
+                <input 
+                    type="password" 
+                    id="password" 
+                    placeholder="*************" 
+                    required
+                    class="w-full bg-teal-500/80 text-cyan-950 placeholder-cyan-900/70 font-medium px-4 py-2.5 rounded-xl focus:outline-none focus:ring-2 focus:ring-cyan-300 transition-all"
+                >
+
+
+            </div>
+
+            <button 
+                type="submit" 
+                class="w-1/2 mx-auto mt-2 bg-teal-500 text-cyan-950 font-bold text-lg py-2 rounded-xl hover:bg-teal-400 active:scale-95 transition-all shadow-md cursor-pointer"
+            >    
+                Cadastre-se
+            </button>
+        </form>
+
+        <div class="w-full flex flex-col items-center my-4">
+            <span class="text-xs font-light text-cyan-300/70 lowercase mb-2">ou</span>
+            <div class="w-full border-t border-cyan-500/40 relative">
+
+                <div class="absolute -top-2 left-1/2 -translate-x-1/2 bg-cyan-950 px-2 text-cyan-400 text-xs">▼</div>
+            </div>
+        </div>
+
+        <div class="flex gap-6 mt-2">
+            <a href="#" class="w-10 h-10 flex items-center justify-center bg-cyan-900/60 border border-cyan-500/30 rounded-xl hover:bg-cyan-500 hover:text-cyan-950 transition-all text-xl font-bold">f</a>
+            <a href="#" class="w-10 h-10 flex items-center justify-center bg-cyan-900/60 border border-cyan-500/30 rounded-xl hover:bg-cyan-500 hover:text-cyan-950 transition-all text-xl font-bold">G</a>
+            <a href="#" class="w-10 h-10 flex items-center justify-center bg-cyan-900/60 border border-cyan-500/30 rounded-xl hover:bg-cyan-500 hover:text-cyan-950 transition-all text-xl font-bold">t</a>
+        </div>
+
+    </main>
+
+</body>
+</html>
